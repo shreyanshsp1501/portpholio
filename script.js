@@ -1,4 +1,4 @@
-/* ================= TYPING ANIMATION ================= */
+// /* ================= TYPING ANIMATION ================= */
 
 const typingElement = document.getElementById("typing");
 
