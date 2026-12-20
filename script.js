@@ -57,7 +57,7 @@ function deleteEffect() {
 typeEffect();
 
 
-/* ================= DARK / LIGHT MODE ================= */
+// /* ================= DARK / LIGHT MODE ================= */
 
 const themeBtn = document.getElementById("themeBtn");
 
